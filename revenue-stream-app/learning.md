@@ -1,0 +1,1 @@
+In MVVM architecture 1. model - has api or data fetching code. 2. viewmodel - has state update code written logic of redux. 3. view has ui react code. The onclick handler function will be written in viewmodel and view should only have called the handler function inside the jsx.

@@ -1,0 +1,1 @@
+This is revenue stream app made in react.
